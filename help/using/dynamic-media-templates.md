@@ -13,10 +13,10 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b4d4525733ecb7beeec9babd93b479a89760e820
+source-git-commit: b5ebc3c612508f55870311158a03048fb7390404
 workflow-type: tm+mt
-source-wordcount: '3017'
-ht-degree: 99%
+source-wordcount: '3023'
+ht-degree: 98%
 ---
 # Modèles Dynamic Media{#dynamic-media-templates}
 
@@ -27,7 +27,7 @@ ht-degree: 99%
 >id="assets_dm_templates"
 >title="Gérer les modèles Dynamic Media"
 >abstract="Créez et personnalisez des bannières d’images et de texte à la volée grâce à une interface WYSIWYG facile à utiliser, et incorporez l’URL Dynamic Media dans n’importe quelle application propriétaire ou tierce, pour offrir des expériences très attrayantes. Faites un essai !"
->additional-url="https://images-tv.adobe.com/mpcv3/4477/b74738ca-888c-4a37-9a9e-14fabd68ee45_1738206841.854x480at800_h264.mp4" text="Regarder la vidéo"
+>additional-url="https://images-tv.adobe.com/mpcv3/4477/3510395/83ae6547-4e15-42b2-8ded-5e85c06d399f/f729d5d8-8155-4beb-9355-1dba9ebb20b2_1796893371.854x480at800_h264.mp4" text="Regarder la vidéo"
 
 Créez des modèles Dynamic Media à l’aide d’un éditeur de modèles WYSIWYG et incluez plusieurs images et calques de texte pour créer rapidement des bannières et des brochures et les utiliser dans des applications en aval. Vous pouvez également ajouter des paramètres aux calques d’image et de texte du modèle et utiliser des [URL Dynamic Media](https://experienceleague.adobe.com/fr/docs/commerce-admin/content-design/wysiwyg/storage/catalog-urls-dynamic-media) pour mettre à jour les valeurs de ces calques en temps réel.
 
@@ -41,7 +41,7 @@ Voici quelques-unes des fonctions principales :
 
 Voici quelques-uns des principaux avantages des modèles Dynamic Media :
 
-* **Optimisez le Personalization 1:1:** Personnalisez le contenu en fonction des signaux client en temps réel.
+* **Optimisez le Personalization 1:1 :** personnalisez le contenu en fonction des signaux client en temps réel.
 * **Réduction des efforts manuels :** automatisez et accélérez la création et la gestion de contenu.
 * **Garantir des expériences omnicanal cohérentes :** maintenez la cohérence de la marque sur l’ensemble des canaux.
 * **Réutilisation efficace du contenu :** évitez le contenu à usage unique et mettez à l’échelle avec des modèles dynamiques paramétrés.
